@@ -1,0 +1,15 @@
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+.test_tmp_*/
+*.py[cod]
+archive/
+archive.zip
+*.pkl
+*.parquet
+outputs/*
+!outputs/.gitkeep
+reports/*
+!reports/.gitkeep
+*.log
